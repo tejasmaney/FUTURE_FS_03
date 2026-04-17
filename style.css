@@ -1,0 +1,117 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fdf6ec;   /* Soft cream */
+color:#3e2c23;        /* Coffee brown text */
+}
+
+/* HEADER */
+header{
+background:#6f4e37;   /* Coffee brown */
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* NAV */
+nav{
+background:#d2b48c;   /* Light mocha */
+text-align:center;
+padding:10px;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:#3e2c23;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#8b5e3c;  /* Darker brown */
+}
+
+/* SECTIONS */
+section{
+padding:40px;
+text-align:center;
+}
+
+/* MENU */
+.menu-item{
+background:white;
+padding:20px;
+margin:15px auto;
+width:300px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.menu-item:hover{
+transform:translateY(-5px);
+}
+
+/* GALLERY */
+.gallery img{
+width:250px;
+margin:10px;
+border-radius:12px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* CONTACT */
+input,textarea{
+display:block;
+margin:10px auto;
+padding:10px;
+width:250px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+padding:10px 20px;
+background:#8b5e3c;   /* Coffee accent */
+color:white;
+border:none;
+cursor:pointer;
+border-radius:6px;
+transition:0.3s;
+}
+
+button:hover
+
+/* FOOTER */
+footer{
+background:#3e2c23;
+color:#fdf6ec;
+text-align:center;
+padding:15px;
+}
+
+/* BENEFITS */
+.benefits{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.benefit{
+background:white;
+padding:20px;
+margin:15px;
+width:250px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.benefit:hover{
+transform:translateY(-5px);
+}
